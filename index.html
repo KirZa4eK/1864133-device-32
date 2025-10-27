@@ -1,12 +1,310 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" class="no-js">
   <head>
     <meta charset="utf-8">
-    <title>HTML Academy: Девайс</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Девайс — магазин умной техники</title>
+    <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="logo" href="#top">Device</a>
+        <nav class="nav" aria-label="Главное меню">
+          <a class="nav__link nav__link--active" href="#catalog">Каталог</a>
+          <a class="nav__link" href="#services">Сервисы</a>
+          <a class="nav__link" href="#delivery">Доставка</a>
+          <a class="nav__link" href="#contacts">Контакты</a>
+        </nav>
+        <div class="header__actions">
+          <a class="header__action" href="#newsletter" title="Подписаться на новости">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16v16H4z" opacity="0.3" />
+              <path d="M4 4l8 7 8-7" />
+            </svg>
+            <span>Подписка</span>
+          </a>
+          <a class="header__action" href="#feedback" data-modal="feedback">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <span>Связаться</span>
+          </a>
+        </div>
+      </div>
+    </header>
 
-    <p>Репозиторий создан для обучения на профессиональном онлайн‑курсе «<a href="https://htmlacademy.ru/intensive/htmlcss">HTML и CSS. Профессиональная вёрстка сайтов</a>».</p>
+    <main>
+      <section class="hero" id="catalog">
+        <div class="container">
+          <div class="hero__wrapper">
+            <div class="hero__slides">
+              <article class="hero__slide" id="hero-slide-1">
+                <div class="hero__visual" aria-hidden="true">VR</div>
+                <div class="hero__content">
+                  <h2>Виртуальная реальность без проводов</h2>
+                  <p>Шлем Device One работает до 6 часов без подзарядки и синхронизируется с вашими любимыми платформами для игр и кино.</p>
+                  <a class="button" href="#services">Узнать подробнее</a>
+                  <dl class="hero__stats">
+                    <div class="hero__stat">
+                      <dt>4K</dt>
+                      <dd class="text-muted">Разрешение</dd>
+                    </div>
+                    <div class="hero__stat">
+                      <dt>6 ч</dt>
+                      <dd class="text-muted">Автономность</dd>
+                    </div>
+                    <div class="hero__stat">
+                      <dt>320 г</dt>
+                      <dd class="text-muted">Вес</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
 
+              <article class="hero__slide" id="hero-slide-2">
+                <div class="hero__visual" aria-hidden="true">AI</div>
+                <div class="hero__content">
+                  <h2>Умная колонка для вашего дома</h2>
+                  <p>Голосовой помощник Device Home управляет освещением, техникой и охранной системой. Отвечает на вопросы и создает атмосферу.</p>
+                  <a class="button" href="#delivery">Купить сейчас</a>
+                  <dl class="hero__stats">
+                    <div class="hero__stat">
+                      <dt>8 м</dt>
+                      <dd class="text-muted">Радиус слышимости</dd>
+                    </div>
+                    <div class="hero__stat">
+                      <dt>24/7</dt>
+                      <dd class="text-muted">Работа ассистента</dd>
+                    </div>
+                    <div class="hero__stat">
+                      <dt>Hi-Fi</dt>
+                      <dd class="text-muted">Звук</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+
+              <article class="hero__slide" id="hero-slide-3">
+                <div class="hero__visual" aria-hidden="true">AR</div>
+                <div class="hero__content">
+                  <h2>Гаджеты дополненной реальности</h2>
+                  <p>Очки Device Glass помогают в путешествиях, работе и учебе. Мгновенно переводят надписи, строят маршруты и подсказывают подсказки.</p>
+                  <a class="button" href="#newsletter">Получить предложение</a>
+                  <dl class="hero__stats">
+                    <div class="hero__stat">
+                      <dt>12 ч</dt>
+                      <dd class="text-muted">Работа без зарядки</dd>
+                    </div>
+                    <div class="hero__stat">
+                      <dt>IP67</dt>
+                      <dd class="text-muted">Защита корпуса</dd>
+                    </div>
+                    <div class="hero__stat">
+                      <dt>99 г</dt>
+                      <dd class="text-muted">Вес очков</dd>
+                    </div>
+                  </dl>
+                </div>
+              </article>
+            </div>
+            <div class="hero__controls" role="tablist" aria-label="Слайды промо">
+              <button class="hero__dot" type="button" aria-label="Первый слайд" aria-controls="hero-slide-1"></button>
+              <button class="hero__dot" type="button" aria-label="Второй слайд" aria-controls="hero-slide-2"></button>
+              <button class="hero__dot" type="button" aria-label="Третий слайд" aria-controls="hero-slide-3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" aria-labelledby="categories-title">
+        <div class="container">
+          <h2 class="section-title" id="categories-title">Категории товаров</h2>
+          <div class="categories__grid">
+            <article class="category-card">
+              <h3 class="category-card__title">Виртуальная реальность</h3>
+              <p class="category-card__description">Шлемы, контроллеры и аксессуары для полного погружения в игры и кино.</p>
+            </article>
+            <article class="category-card">
+              <h3 class="category-card__title">Умный дом</h3>
+              <p class="category-card__description">Колонки, станции, камеры и датчики безопасности для вашего жилья.</p>
+            </article>
+            <article class="category-card">
+              <h3 class="category-card__title">Портативная электроника</h3>
+              <p class="category-card__description">Беспроводные наушники, колонки и зарядки с поддержкой быстрой зарядки.</p>
+            </article>
+            <article class="category-card">
+              <h3 class="category-card__title">Гаджеты для творчества</h3>
+              <p class="category-card__description">Графические планшеты, смарт-ручки и профессиональные аксессуары.</p>
+            </article>
+            <article class="category-card">
+              <h3 class="category-card__title">Здоровье и спорт</h3>
+              <p class="category-card__description">Фитнес-браслеты, смарт-часы и датчики активности нового поколения.</p>
+            </article>
+            <article class="category-card">
+              <h3 class="category-card__title">Роботы и игрушки</h3>
+              <p class="category-card__description">Соберите собственный парк роботов и программируемых конструкторов.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" aria-labelledby="features-title">
+        <div class="container">
+          <h2 class="section-title" id="features-title">Почему выбирают нас</h2>
+          <div class="features__grid">
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">🚚</div>
+              <h3>Быстрая доставка по России</h3>
+              <p>Сотрудничаем с проверенными курьерскими службами. Средний срок доставки — от 1 до 3 дней.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">🛡️</div>
+              <h3>Гарантия и сервис</h3>
+              <p>Расширенная гарантия до 24 месяцев и собственный сервисный центр для ремонта и настройки.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">💬</div>
+              <h3>Экспертная поддержка</h3>
+              <p>Команда консультантов поможет подобрать технику и ответит на любые вопросы 24/7.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">🎁</div>
+              <h3>Бонусы и программы лояльности</h3>
+              <p>Начисляем баллы за каждую покупку и дарим скидки постоянным клиентам.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="services__inner">
+            <div>
+              <h2 class="section-title" id="services-title">Сервисные решения Device</h2>
+              <p class="text-muted">У нас целая экосистема услуг, которые делают покупки еще удобнее. Выберите вкладку и узнайте, что подходит именно вам.</p>
+            </div>
+            <div class="services__tabs" role="tablist">
+              <button class="services__tab" type="button" role="tab" aria-controls="service-panel-1">Кредит и рассрочка</button>
+              <button class="services__tab" type="button" role="tab" aria-controls="service-panel-2">Трейд-ин</button>
+              <button class="services__tab" type="button" role="tab" aria-controls="service-panel-3">Смарт-настройка</button>
+            </div>
+            <div class="services__panels">
+              <article class="services__panel" id="service-panel-1" role="tabpanel">
+                <div>
+                  <h3>Покупайте сейчас — платите потом</h3>
+                  <p>Рассрочка до 12 месяцев без переплат и скрытых комиссий. Онлайн-одобрение за 5 минут прямо в корзине.</p>
+                  <a class="button" href="#delivery">Оформить</a>
+                </div>
+                <div class="services__illustration" aria-hidden="true">12</div>
+              </article>
+              <article class="services__panel" id="service-panel-2" role="tabpanel">
+                <div>
+                  <h3>Обмен старой техники на новую</h3>
+                  <p>Принесите старый гаджет в любой магазин или отправьте курьером. Мы оценим и сделаем скидку на покупку.</p>
+                  <a class="button" href="#catalog">Оценить</a>
+                </div>
+                <div class="services__illustration" aria-hidden="true">∞</div>
+              </article>
+              <article class="services__panel" id="service-panel-3" role="tabpanel">
+                <div>
+                  <h3>Установим и настроим за вас</h3>
+                  <p>Мастера подключат умный дом, соберут компьютер, настроят системы безопасности и обучат пользоваться.</p>
+                  <a class="button" href="#contacts">Вызвать мастера</a>
+                </div>
+                <div class="services__illustration" aria-hidden="true">★</div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="delivery" id="delivery" aria-labelledby="delivery-title">
+        <div class="container">
+          <div class="delivery__card">
+            <div>
+              <h2 class="section-title" id="delivery-title">Доставка и самовывоз</h2>
+              <p>Выбирайте подходящий способ: курьер, постамат или наши фирменные точки. Бесплатная доставка при заказе от 5 000 ₽.</p>
+            </div>
+            <div>
+              <p>В день доставки мы пришлем уведомление и точное время прибытия курьера. В крупных городах работаем день-в-день.</p>
+              <a class="button" href="#feedback" data-modal="feedback">Задать вопрос</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+        <div class="container newsletter__inner">
+          <div class="newsletter__text">
+            <h2 class="section-title" id="newsletter-title">Подпишитесь на новости</h2>
+            <p>Получайте подборки новых устройств, обзоры и персональные предложения первыми.</p>
+          </div>
+          <form class="newsletter__form" action="#" method="post">
+            <label class="visually-hidden" for="newsletter-email">Электронная почта</label>
+            <input id="newsletter-email" type="email" name="email" placeholder="Ваш e-mail" required>
+            <button class="button" type="submit">Подписаться</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="container">
+        <div class="footer__inner">
+          <div>
+            <div class="footer__brand">Device</div>
+            <p>Магазин умной техники и аксессуаров. Работаем с 2013 года и создаем сервис, которым гордимся.</p>
+          </div>
+          <div class="footer__links">
+            <strong>Разделы</strong>
+            <a href="#catalog">Каталог</a>
+            <a href="#services">Сервисы</a>
+            <a href="#delivery">Доставка</a>
+            <a href="#newsletter">Подписка</a>
+          </div>
+          <div class="footer__contacts">
+            <strong>Контакты</strong>
+            <span>+7 (495) 555-55-55</span>
+            <span>support@device.store</span>
+            <span>Москва, Тверская, 24</span>
+          </div>
+          <div>
+            <strong>Соцсети</strong>
+            <div class="footer__socials">
+              <a href="https://t.me/htmlacademy" aria-label="Телеграм">TG</a>
+              <a href="https://vk.com/htmlacademy" aria-label="ВКонтакте">VK</a>
+              <a href="https://www.youtube.com/c/HTMLAcademyRUS" aria-label="YouTube">YT</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2024 Device. Все права защищены.</span>
+          <span>Сделано в HTML Academy</span>
+        </div>
+      </div>
+    </footer>
+
+    <section class="modal" id="feedback" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog">
+        <button class="modal__close" type="button" aria-label="Закрыть"></button>
+        <h2>Свяжитесь с нами</h2>
+        <p class="text-muted">Заполните форму — мы ответим в течение рабочего дня.</p>
+        <form class="modal__form" action="#" method="post">
+          <label class="visually-hidden" for="feedback-name">Имя</label>
+          <input id="feedback-name" name="name" type="text" placeholder="Имя" required>
+          <label class="visually-hidden" for="feedback-email">Электронная почта</label>
+          <input id="feedback-email" name="email" type="email" placeholder="E-mail" required>
+          <label class="visually-hidden" for="feedback-message">Сообщение</label>
+          <textarea id="feedback-message" name="message" placeholder="Ваш вопрос"></textarea>
+          <button class="button" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <script>
+      document.documentElement.classList.remove('no-js');
+    </script>
+    <script src="js/main.js" defer></script>
   </body>
 </html>
